@@ -468,7 +468,7 @@ export default function App() {
                 Tentang Kami
               </div>
               <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-deep-navy">
-                Inovasi Cetak Foto Instan Untuk Setiap Kebahagiaan Event Anda
+                Inovasi Cetak Foto Instan Untuk Setiap Kebahagiaan Event kalian.
               </h2>
               <div className="w-16 h-1.5 bg-brand-blue rounded-full"></div>
               <p className="text-base text-muted-slate leading-relaxed font-medium">
